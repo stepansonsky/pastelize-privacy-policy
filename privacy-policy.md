@@ -1,21 +1,18 @@
 # Pastelize Privacy Policy
-Last Updated: March 13, 2026
+Last Updated: November 19, 2026
 
 I hold myself to high ethical and moral standards. Pastelize executes ONLY the command to set saturation through the ADB protocol and nothing else. To be fully transparent, I will be open-sourcing the core of the app soon.
 
 This policy explains how I handle your data — which, in short, is as little as possible.
 
 ## Data Collection and Usage
-Pastelize does not collect personal information (such as your name, email, or contact list). I only collect non-personally identifiable technical data for the following purposes:
+Pastelize does not collect personal information (such as your name, email, or contact list), and it does not use any analytics. The only data it collects is technical data for crash reporting.
 
 ### Crash Logs
-If the app crashes, I receive technical details about the error so I can fix it.
-
-### Device Compatibility
-I collect basic device information (e.g., brand, model and OS version) to ensure the app performs well on your specific hardware.
+If the app crashes or runs into an error, I receive technical details about it so I can fix it: the error itself, the app version and basic device information (e.g., model and OS version). To tell how often the app crashes, Crashlytics also notes each time the app is opened — without recording anything you do in it.
 
 ## Third-Party Services
-We use industry-standard analytics tools (such as Google Analytics and Google Firebase Crashlytics) to process the technical data mentioned above. These services do not receive any information that could be used to identify you personally.
+Crash reports are processed by Google Firebase Crashlytics. It tells app installations apart only by a random identifier, which is not linked to your identity.
 
 ## Consent
 By using Pastelize, you consent to this Privacy Policy.
